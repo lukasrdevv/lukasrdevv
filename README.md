@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://twitter.com/lukasrdevv" target="blank"><img src="https://img.shields.io/twitter/follow/lukasrdevv?logo=twitter&style=for-the-badge" alt="lukasrdevv" /></a> </p>
 
-- 🔭 I’m currently working on **AI Meal Planner**
+- 🔭 I’m currently working on <a href="https://lukasrdevv.vercel.app">**multiple projects**</a>
 
 - 🧐 I'm currently learning **Production Postgres, automated testing & LLM evals**
 
